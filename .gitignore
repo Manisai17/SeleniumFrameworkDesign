@@ -1,0 +1,5 @@
+target/
+test-output/
+*.class
+DS_Store
+.idea/
